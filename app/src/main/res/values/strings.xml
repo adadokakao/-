@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">CinePulse</string>
+    <string name="studio_subtitle">AI Video &amp; Synchronized Audio Studio</string>
+    <string name="prompt_section_title">Scene Prompt</string>
+    <string name="prompt_placeholder">Describe the main scene you want to direct…</string>
+    <string name="prompt_motion_label">Motion &amp; Action</string>
+    <string name="prompt_motion_hint">e.g., Flames rising swiftly, smooth tracking movement</string>
+    <string name="prompt_environment_label">Environment, Lighting &amp; Mood</string>
+    <string name="prompt_environment_hint">e.g., Warm amber tungsten glow, cozy twilight calm</string>
+    <string name="prompt_camera_label">Camera &amp; Cinematography</string>
+    <string name="prompt_camera_hint">e.g., Medium close-up, 35mm film grain, shallow depth of field</string>
+    <string name="prompt_audio_label">Synchronized Audio</string>
+    <string name="prompt_audio_hint">e.g., Sizzling oil, soft purring, warm ambient score</string>
+    <string name="example_cinematic_label">Cinematic Kitchen</string>
+    <string name="example_natural_label">Sunlit Cat</string>
+    <string name="generate_video_cta">Generate Video</string>
+    <string name="cancel_generation_cta">Cancel</string>
+    <string name="refine_scene_cta">Refine Scene</string>
+    <string name="download_mp4_cta">Save MP4</string>
+    <string name="share_mp4_cta">Share</string>
+    <string name="history_title">Session Reels</string>
+    <string name="history_empty_title">No reels generated yet</string>
+    <string name="history_empty_subtitle">Your generated clips with synchronized audio will appear here for instant replay and MP4 export.</string>
+    <string name="advanced_settings_title">Production Settings</string>
+    <string name="model_availability_checking">Checking model availability…</string>
+    <string name="model_refresh_cd">Refresh available models</string>
+    <string name="api_key_missing_banner">GEMINI_API_KEY is not configured. Add it in the AI Studio Secrets panel and rebuild to generate videos.</string>
+</resources>

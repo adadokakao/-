@@ -1,0 +1,6 @@
+{
+  "name": "CinePulse",
+  "description": "Cinematic text-to-video studio with synchronized audio powered by Gemini Omni Flash and Veo models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
